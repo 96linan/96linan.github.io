@@ -175,7 +175,9 @@ I expect the level of <strong>commitment, initiative, and ambition</strong> from
 
 <div style="max-height:220px; overflow-y:auto; padding-right:8px;">
   <ul>
-
+    <li><strong>Cover Paper:</strong> Our work about Open-Set Semiconductor Defect Classification in SEM Images via Uncertainty-Aware Local Prototype Alignment is accepted by <span style="color:red"> AI Engineering</span>.</li>
+    <li>Our work about Multi-Agent Deep Reinforcement Learning for Multimodal Remote Sensing Feature Learning is accepted by <span style="color:red"> IEEE JSTARS</span>.</li>
+<li>Our work about Medical Structure Proxy Alignment for Personalized Federated EHR Graph Learning is accepted by <span style="color:red"> IEEE JBHI</span>.</li>
      <li>Our work about Causal Learning for Out-of-Distribution Node Classification is accepted by <span style="color:red"> IEEE IoTJ</span>.</li>
       <li>Our work about ENAS for  Neural Combinatorial Optimization is accepted by <span style="color:red">TEVC</span>.</li>
 
