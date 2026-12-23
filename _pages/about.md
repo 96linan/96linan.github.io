@@ -175,8 +175,8 @@ I expect the level of <strong>commitment, initiative, and ambition</strong> from
 
 <div style="max-height:220px; overflow-y:auto; padding-right:8px;">
   <ul>
-<li><strong>Cover Paper:</strong> Our work about Open-Set Semiconductor Defect Classification in SEM Images via Uncertainty-Aware Local Prototype Alignment is accepted by <span style="color:red"> AI Engineering</span>. <img src="https://github.com/96linan/96linan.github.io/blob/master/cover.png" alt="Cover Paper" style="max-width:200px;vertical-align:middle;"></li>
-        <li>Our work about Multi-Agent Deep Reinforcement Learning for Multimodal Remote Sensing Feature Learning is accepted by <span style="color:red"> IEEE JSTARS</span>.</li>
+<li><strong>Cover Paper:</strong> Our work about Open-Set Semiconductor Defect Classification in SEM Images via Uncertainty-Aware Local Prototype Alignment is accepted by <span style="color:red"> AI Engineering</span>. [<a href="https://raw.githubusercontent.com/96linan/96linan.github.io/master/cover.png" target="_blank">Cover</a>]</li>
+    <li>Our work about Multi-Agent Deep Reinforcement Learning for Multimodal Remote Sensing Feature Learning is accepted by <span style="color:red"> IEEE JSTARS</span>.</li>
 <li>Our work about Medical Structure Proxy Alignment for Personalized Federated EHR Graph Learning is accepted by <span style="color:red"> IEEE JBHI</span>.</li>
      <li>Our work about Causal Learning for Out-of-Distribution Node Classification is accepted by <span style="color:red"> IEEE IoTJ</span>.</li>
       <li>Our work about ENAS for  Neural Combinatorial Optimization is accepted by <span style="color:red">TEVC</span>.</li>
